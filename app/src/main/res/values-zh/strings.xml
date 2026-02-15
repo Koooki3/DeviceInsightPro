@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Insight Pro</string>
+    <!-- Nav -->
+    <string name="nav_overview">概览</string>
+    <string name="nav_hardware">硬件</string>
+    <string name="nav_system">系统</string>
+    <string name="nav_tools">工具</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_privacy">隐私</string>
+    <!-- Dashboard -->
+    <string name="dashboard_title">概览</string>
+    <string name="realtime_monitor">实时监测</string>
+    <string name="card_device">设备</string>
+    <string name="card_memory">内存 (RAM)</string>
+    <string name="card_storage">存储 (ROM)</string>
+    <string name="card_battery">电池</string>
+    <string name="card_screen">屏幕</string>
+    <string name="label_manufacturer">制造商</string>
+    <string name="label_brand">品牌</string>
+    <string name="label_model">型号</string>
+    <string name="label_processor">处理器</string>
+    <string name="label_soc">SoC</string>
+    <string name="label_charging">(充电中)</string>
+    <string name="label_battery_level">电量</string>
+    <string name="label_temp">温度</string>
+    <string name="label_resolution">分辨率</string>
+    <string name="label_refresh_rate">刷新率</string>
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="language_title">语言</string>
+    <string name="language_follow_system">跟随系统</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+    <!-- Hardware detail -->
+    <string name="hardware_title">硬件详情</string>
+    <string name="section_device_soc">设备与 SoC</string>
+    <string name="section_soc">SoC / 处理器</string>
+    <string name="section_memory">内存</string>
+    <string name="section_storage">存储</string>
+    <string name="section_display">显示屏</string>
+    <string name="section_battery">电池</string>
+    <string name="section_sensors">传感器</string>
+    <string name="section_device_id">设备标识</string>
+    <string name="label_device_model">设备型号</string>
+    <string name="label_soc_processor">SoC / 处理器</string>
+    <string name="label_cores">核心数</string>
+    <string name="label_core_freq">核心 %d 频率</string>
+    <string name="label_core_governor">核心 %d 调度器</string>
+    <string name="label_total_mem">总容量 (MemTotal)</string>
+    <string name="label_used">已用</string>
+    <string name="label_system_total_mem">系统报告总内存</string>
+    <string name="label_system_avail_mem">系统报告可用</string>
+    <string name="label_cached">缓存 (Cached)</string>
+    <string name="label_swap_total">Swap 总</string>
+    <string name="label_swap_free">Swap 可用</string>
+    <string name="label_total">总容量</string>
+    <string name="label_available">可用</string>
+    <string name="label_resolution_physical">分辨率 (物理)</string>
+    <string name="label_density_dpi">密度 DPI</string>
+    <string name="label_density">密度</string>
+    <string name="label_size_inch">尺寸(约)</string>
+    <string name="label_inch">英寸</string>
+    <string name="label_level">电量</string>
+    <string name="label_capacity_level">容量等级</string>
+    <string name="label_voltage">电压</string>
+    <string name="label_remaining_mah">剩余电量</string>
+    <string name="label_health">健康</string>
+    <string name="label_tech">技术</string>
+    <string name="label_charging_status">充电</string>
+    <string name="label_charging_source">充电来源</string>
+    <string name="label_sensor_count">数量</string>
+    <string name="label_sensors_more">共 %d 个</string>
+    <string name="label_device">设备</string>
+    <string name="label_board">主板</string>
+    <string name="label_hardware">硬件</string>
+    <string name="value_yes">是</string>
+    <string name="value_no">否</string>
+    <!-- System info -->
+    <string name="system_title">系统与软件</string>
+    <string name="section_system">系统</string>
+    <string name="section_fingerprint">指纹</string>
+    <string name="label_android_version">Android 版本</string>
+    <string name="label_api_level">API 级别</string>
+    <string name="label_security_patch">安全补丁</string>
+    <string name="label_kernel_version">内核版本</string>
+    <string name="label_build_id">构建 ID</string>
+    <string name="label_build_display">构建显示</string>
+    <string name="label_bootloader">Bootloader</string>
+    <!-- Privacy -->
+    <string name="privacy_title">隐私政策</string>
+    <string name="privacy_body">本应用（Device Insight Pro）郑重声明：\n\n• 本应用收集的所有硬件和软件信息均仅在您的设备本地处理，用于信息展示，绝不用于上传、存储或与第三方共享。\n\n• 我们仅在功能必需时申请权限，并在下方说明每项权限的用途：\n\n  - 无后台常驻权限：应用不收集个人身份信息。\n  - 若使用网络信息、Wi‑Fi 详情等功能，会申请相应网络/位置相关权限，仅用于展示网络状态。\n  - 若使用悬浮窗监测功能，会申请「显示在其他应用上层」权限，仅用于在前台显示性能数据。\n  - 若使用摄像头参数查看，仅读取设备能力，不拍摄或存储照片。\n\n• 我们不会收集、上传或分享您的个人身份信息或隐私数据。\n\n如有更新，我们会在此页面或应用内通知中说明。</string>
+    <!-- Common -->
+    <string name="loading">加载中…</string>
+    <string name="tools_title">硬件测试与工具</string>
+    <string name="privacy_policy_title">隐私政策</string>
+    <!-- Battery health -->
+    <string name="battery_health_good">良好</string>
+    <string name="battery_health_overheat">过热</string>
+    <string name="battery_health_dead">损坏</string>
+    <string name="battery_health_over_voltage">过压</string>
+    <string name="battery_health_unspecified">未知故障</string>
+    <string name="battery_health_cold">过冷</string>
+    <string name="battery_health_unknown">未知</string>
+    <!-- Charging source -->
+    <string name="charging_wireless">无线</string>
+    <string name="charging_none">—</string>
+    <!-- Capacity level -->
+    <string name="capacity_full">满</string>
+    <string name="capacity_high">高</string>
+    <string name="capacity_normal">正常</string>
+    <string name="capacity_low">低</string>
+    <string name="capacity_critical">极低</string>
+    <!-- Sensor types -->
+    <string name="sensor_accelerometer">加速度计</string>
+    <string name="sensor_gyroscope">陀螺仪</string>
+    <string name="sensor_magnetic">磁力计</string>
+    <string name="sensor_light">光线传感器</string>
+    <string name="sensor_pressure">气压计</string>
+    <string name="sensor_proximity">距离传感器</string>
+    <string name="sensor_ambient_temp">环境温度</string>
+    <string name="sensor_humidity">湿度</string>
+    <string name="sensor_step_counter">计步</string>
+    <string name="sensor_step_detector">步态检测</string>
+    <string name="sensor_gravity">重力</string>
+    <string name="sensor_linear_accel">线性加速度</string>
+    <string name="sensor_rotation">旋转矢量</string>
+    <string name="sensor_significant_motion">显著运动</string>
+    <string name="sensor_heart_rate">心率</string>
+    <string name="sensor_unknown">传感器(%d)</string>
+</resources>

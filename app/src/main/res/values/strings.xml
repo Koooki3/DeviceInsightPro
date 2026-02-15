@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Insight Pro</string>
+    <!-- Nav -->
+    <string name="nav_overview">Overview</string>
+    <string name="nav_hardware">Hardware</string>
+    <string name="nav_system">System</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_privacy">Privacy</string>
+    <!-- Dashboard -->
+    <string name="dashboard_title">Overview</string>
+    <string name="realtime_monitor">Realtime</string>
+    <string name="card_device">Device</string>
+    <string name="card_memory">Memory (RAM)</string>
+    <string name="card_storage">Storage (ROM)</string>
+    <string name="card_battery">Battery</string>
+    <string name="card_screen">Screen</string>
+    <string name="label_manufacturer">Manufacturer</string>
+    <string name="label_brand">Brand</string>
+    <string name="label_model">Model</string>
+    <string name="label_processor">Processor</string>
+    <string name="label_soc">SoC</string>
+    <string name="label_charging">(Charging)</string>
+    <string name="label_battery_level">Level</string>
+    <string name="label_temp">Temp</string>
+    <string name="label_resolution">Resolution</string>
+    <string name="label_refresh_rate">Refresh rate</string>
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="language_title">Language</string>
+    <string name="language_follow_system">Follow system</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+    <!-- Hardware detail -->
+    <string name="hardware_title">Hardware</string>
+    <string name="section_device_soc">Device &amp; SoC</string>
+    <string name="section_soc">SoC / Processor</string>
+    <string name="section_memory">Memory</string>
+    <string name="section_storage">Storage</string>
+    <string name="section_display">Display</string>
+    <string name="section_battery">Battery</string>
+    <string name="section_sensors">Sensors</string>
+    <string name="section_device_id">Device ID</string>
+    <string name="label_device_model">Device model</string>
+    <string name="label_soc_processor">SoC / Processor</string>
+    <string name="label_cores">Cores</string>
+    <string name="label_core_freq">Core %d freq</string>
+    <string name="label_core_governor">Core %d governor</string>
+    <string name="label_total_mem">Total (MemTotal)</string>
+    <string name="label_used">Used</string>
+    <string name="label_system_total_mem">System total memory</string>
+    <string name="label_system_avail_mem">System available</string>
+    <string name="label_cached">Cached</string>
+    <string name="label_swap_total">Swap total</string>
+    <string name="label_swap_free">Swap free</string>
+    <string name="label_total">Total</string>
+    <string name="label_available">Available</string>
+    <string name="label_resolution_physical">Resolution (physical)</string>
+    <string name="label_density_dpi">Density DPI</string>
+    <string name="label_density">Density</string>
+    <string name="label_size_inch">Size (approx.)</string>
+    <string name="label_inch">inch</string>
+    <string name="label_level">Level</string>
+    <string name="label_capacity_level">Capacity level</string>
+    <string name="label_voltage">Voltage</string>
+    <string name="label_remaining_mah">Remaining</string>
+    <string name="label_health">Health</string>
+    <string name="label_tech">Technology</string>
+    <string name="label_charging_status">Charging</string>
+    <string name="label_charging_source">Charging source</string>
+    <string name="label_sensor_count">Count</string>
+    <string name="label_sensors_more">%d total</string>
+    <string name="label_device">Device</string>
+    <string name="label_board">Board</string>
+    <string name="label_hardware">Hardware</string>
+    <string name="value_yes">Yes</string>
+    <string name="value_no">No</string>
+    <!-- System info -->
+    <string name="system_title">System &amp; Software</string>
+    <string name="section_system">System</string>
+    <string name="section_fingerprint">Fingerprint</string>
+    <string name="label_android_version">Android version</string>
+    <string name="label_api_level">API level</string>
+    <string name="label_security_patch">Security patch</string>
+    <string name="label_kernel_version">Kernel version</string>
+    <string name="label_build_id">Build ID</string>
+    <string name="label_build_display">Build display</string>
+    <string name="label_bootloader">Bootloader</string>
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_body">This app (Device Insight Pro) states:\n\n• All hardware and software information collected by this app is processed only locally on your device for display purposes and is never uploaded, stored or shared with third parties.\n\n• We only request permissions when necessary for features, and explain each permission below:\n\n  - No background permissions: the app does not collect personal identity information.\n  - For network/Wi‑Fi details, we may request network or location permissions only to display network status.\n  - For overlay monitoring, we request \"display over other apps\" only to show performance data in the foreground.\n  - For camera parameters, we only read device capabilities and do not capture or store photos.\n\n• We do not collect, upload or share your personal identity or privacy data.\n\nUpdates will be described on this page or in-app.</string>
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="tools_title">Tools</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <!-- Battery health (for BatteryInfoProvider) -->
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_overheat">Overheat</string>
+    <string name="battery_health_dead">Dead</string>
+    <string name="battery_health_over_voltage">Over voltage</string>
+    <string name="battery_health_unspecified">Unknown failure</string>
+    <string name="battery_health_cold">Cold</string>
+    <string name="battery_health_unknown">Unknown</string>
+    <!-- Charging source -->
+    <string name="charging_wireless">Wireless</string>
+    <string name="charging_none">—</string>
+    <!-- Capacity level -->
+    <string name="capacity_full">Full</string>
+    <string name="capacity_high">High</string>
+    <string name="capacity_normal">Normal</string>
+    <string name="capacity_low">Low</string>
+    <string name="capacity_critical">Critical</string>
+    <!-- Sensor types -->
+    <string name="sensor_accelerometer">Accelerometer</string>
+    <string name="sensor_gyroscope">Gyroscope</string>
+    <string name="sensor_magnetic">Magnetometer</string>
+    <string name="sensor_light">Light</string>
+    <string name="sensor_pressure">Pressure</string>
+    <string name="sensor_proximity">Proximity</string>
+    <string name="sensor_ambient_temp">Ambient temperature</string>
+    <string name="sensor_humidity">Humidity</string>
+    <string name="sensor_step_counter">Step counter</string>
+    <string name="sensor_step_detector">Step detector</string>
+    <string name="sensor_gravity">Gravity</string>
+    <string name="sensor_linear_accel">Linear acceleration</string>
+    <string name="sensor_rotation">Rotation vector</string>
+    <string name="sensor_significant_motion">Significant motion</string>
+    <string name="sensor_heart_rate">Heart rate</string>
+    <string name="sensor_unknown">Sensor (%d)</string>
+</resources>
