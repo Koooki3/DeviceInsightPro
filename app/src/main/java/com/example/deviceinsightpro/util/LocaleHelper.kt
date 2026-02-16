@@ -29,10 +29,19 @@ fun Context.getAppLocale(): Locale? = when (getSavedLanguage()) {
 /** 包装 Context，使 Resources 使用指定语言；用于 Application/Activity.attachBaseContext。 */
 fun Context.wrapWithLocale(locale: Locale?): Context {
     if (locale == null) return this
-    val config = Configuration(resources.configuration)
+    val config = Configuration()
     config.setLocale(locale)
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
         config.setLocales(LocaleList(locale))
     }
+    // 复制其他必要的配置
+    val baseConfig = resources.configuration
+    config.screenLayout = baseConfig.screenLayout
+    config.screenWidthDp = baseConfig.screenWidthDp
+    config.screenHeightDp = baseConfig.screenHeightDp
+    config.smallestScreenWidthDp = baseConfig.smallestScreenWidthDp
+    config.densityDpi = baseConfig.densityDpi
+    config.orientation = baseConfig.orientation
+    config.uiMode = baseConfig.uiMode
     return createConfigurationContext(config)
 }
